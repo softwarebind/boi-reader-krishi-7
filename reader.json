@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "slug": "krishi-7",
+  "repo": "softwarebind/boi-reader-krishi-7",
+  "title": "কৃষিশিক্ষা",
+  "subtitle": "সপ্তম শ্রেণি",
+  "classLevels": [
+    7
+  ],
+  "source": "NCTB",
+  "cover": "cover.webp",
+  "pageDir": "pages",
+  "pageCount": 124,
+  "totalPages": 124,
+  "licence": "SEE LICENSE.md",
+  "version": "v1",
+  "generatedAt": "2026-12-28T19:30:34.881Z"
+}
